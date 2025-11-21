@@ -1,0 +1,11 @@
+ID;AssetNumber;Description;InventoryNumber;ResponsibleUser;CostCenter;CurrentLocation;CurrentRoom;Status
+11111111-1111-1111-1111-111111111111;10001;HP Laptop;INV-001;user1@javys.sk;CC-100;Bratislava;101;Active
+22222222-2222-2222-2222-222222222222;10002;Dell Monitor;INV-002;user2@javys.sk;CC-100;Trnava;202;Active
+33333333-3333-3333-3333-333333333333;10003;Mac Laptop;INV-003;user3@javys.sk;CC-100;Michalovce;203;Active
+44444444-4444-4444-4444-444444444444;10004;Lenovo ThinkPad;INV-004;user4@javys.sk;CC-200;Bratislava;B12;Active
+55555555-5555-5555-5555-555555555555;10005;HP ProBook;INV-005;user5@javys.sk;CC-200;Levice;A21;Active
+66666666-6666-6666-6666-666666666666;10006;Apple iMac;INV-006;user6@javys.sk;CC-300;Trnava;C14;Active
+77777777-7777-7777-7777-777777777777;10007;Samsung Monitor;INV-007;user7@javys.sk;CC-300;Bohunice;D04;Active
+88888888-8888-8888-8888-888888888888;10008;Dell Latitude;INV-008;user8@javys.sk;CC-400;Krupina;E33;Active
+99999999-9999-9999-9999-999999999999;10009;Asus ZenBook;INV-009;user9@javys.sk;CC-400;Bratislava;F15;Active
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa;10010;Fujitsu Desktop;INV-010;user10@javys.sk;CC-500;Jaslovské Bohunice;G09;Active

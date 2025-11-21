@@ -1,0 +1,30 @@
+{
+  "name": "mini-mka",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@sap/cds": "^8",
+    "axios": "^1.7.7",
+    "express": "^4",
+    "uuid": "^11.0.2"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^1",
+    "@sap/cds-dk": "^8",
+    "sqlite3": "^5.1.7"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "my.db"
+        }
+      }
+    }
+  }
+}
